@@ -110,7 +110,7 @@ Uses the CDN-hosted [SkillIcons](https://skillicons.dev/) service to render clea
 
 ## 🐍 Contribution Snake Automation
 
-The included workflow [`.github/workflows/snake-profile.yml`](.github/workflows/snake-profile.yml) runs every 12 hours via GitHub Actions:
+The included workflow [`.github/workflows/snake-profile.yml`](.github/workflows/snake-profile.yml) runs every 12 hours, on pushes to `main`, or when manually dispatched:
 - Ingests your real public GitHub contribution graph.
 - Generates light and dark theme animated SVGs:
   - `dist/{{YOUR_GITHUB_USERNAME}}-contribution-snake.svg`
